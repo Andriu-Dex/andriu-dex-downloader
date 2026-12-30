@@ -10,8 +10,9 @@ Programa para Windows, Linux y Android que guarda audio y video público de YouT
 
 - **Audio:** MP3, FLAC, WAV u original, con portada en MP3 y FLAC.
 - **Video:** MP4 o WebM, con selección de resolución.
-- **Playlists y Mix de YouTube:** eliges las canciones y las recibes en un ZIP, o en una carpeta en Android.
+- **Playlists y Mix de YouTube:** eliges las canciones y las recibes en su propia carpeta.
 - **Recorte** de un fragmento y varias descargas a la vez.
+- **Carpetas a tu gusto:** una para el audio y otra para el video.
 - **Actualizaciones** desde el propio programa.
 
 ## Instalar en Android
@@ -19,7 +20,7 @@ Programa para Windows, Linux y Android que guarda audio y video público de YouT
 1. Desde el teléfono, descarga el archivo `AndriuDexDownloader-…-android.apk` de la [última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest).
 2. Ábrelo. Android pedirá permiso para instalar aplicaciones desde el navegador: concédelo y confirma.
 
-Los archivos quedan en **Descargas/Andriu Dex**. También puedes usar **Compartir** en YouTube, TikTok y las demás, y elegir Andriu Dex Downloader.
+Los archivos quedan en **Descargas/Andriu Dex**, salvo que elijas otra carpeta. También puedes usar **Compartir** en YouTube, TikTok y las demás, y elegir Andriu Dex Downloader.
 
 Requiere Android 10 o posterior.
 
