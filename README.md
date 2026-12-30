@@ -1,1 +1,40 @@
-# andriu-dex-downloader
+# Andriu Dex Downloader
+
+Programa de Windows para guardar audio y video de YouTube.
+
+**[Descargar la última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest)**
+
+![Ventana del programa con un video listo para descargar](screenshot.png)
+
+## Qué hace
+
+- **Audio:** MP3, FLAC, WAV u original, con portada en MP3 y FLAC.
+- **Video:** MP4 o WebM, con selección de resolución.
+- **Playlists y Mix:** eliges las canciones y las recibes en un ZIP.
+- **Recorte** de un fragmento y varias descargas a la vez.
+- **Actualizaciones** desde el propio programa.
+
+## Instalar
+
+1. Descarga el archivo `AndriuDexDownloader-…-setup.exe` de la [última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest).
+2. Ábrelo y sigue los pasos. No necesita permisos de administrador ni instalar nada más.
+
+El instalador no está firmado, así que Windows puede mostrar «Windows protegió su PC». Si lo descargaste de esta página, pulsa **Más información** y **Ejecutar de todas formas**.
+
+Requiere Windows 10 u 11 de 64 bits.
+
+## Privacidad
+
+El programa no recopila datos ni usa cuentas. Se conecta a YouTube para buscar y descargar, y a GitHub y PyPI para buscar actualizaciones. El historial se guarda solo en tu equipo.
+
+## Uso responsable
+
+Descarga solo contenido propio, de dominio público, con una licencia que lo permita o con autorización de su titular. Las condiciones de YouTube restringen las descargas, y cada persona es responsable de cumplirlas y de respetar los derechos de autor.
+
+Este proyecto es independiente y no está afiliado a YouTube ni a Google.
+
+## Licencias
+
+El programa es gratuito. Su código no es público y todos los derechos están reservados.
+
+Incluye componentes de terceros con sus propias licencias, entre ellos [FFmpeg](https://ffmpeg.org) (GPL versión 3, [código fuente](https://github.com/FFmpeg/FFmpeg)), [yt-dlp](https://github.com/yt-dlp/yt-dlp) y [Deno](https://github.com/denoland/deno). Los textos completos están en la carpeta `licenses` de la instalación.
