@@ -1,6 +1,6 @@
 # Andriu Dex Downloader
 
-Programa de Windows para guardar audio y video público de YouTube, Facebook, X, TikTok e Instagram (experimental).
+Programa para Windows y Android que guarda audio y video público de YouTube, Facebook, X, TikTok e Instagram (experimental).
 
 **[Descargar la última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest)**
 
@@ -10,11 +10,20 @@ Programa de Windows para guardar audio y video público de YouTube, Facebook, X,
 
 - **Audio:** MP3, FLAC, WAV u original, con portada en MP3 y FLAC.
 - **Video:** MP4 o WebM, con selección de resolución.
-- **Playlists y Mix de YouTube:** eliges las canciones y las recibes en un ZIP.
+- **Playlists y Mix de YouTube:** eliges las canciones y las recibes en un ZIP, o en una carpeta en Android.
 - **Recorte** de un fragmento y varias descargas a la vez.
 - **Actualizaciones** desde el propio programa.
 
-## Instalar
+## Instalar en Android
+
+1. Desde el teléfono, descarga el archivo `AndriuDexDownloader-…-android.apk` de la [última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest).
+2. Ábrelo. Android pedirá permiso para instalar aplicaciones desde el navegador: concédelo y confirma.
+
+Los archivos quedan en **Descargas/Andriu Dex**. También puedes usar **Compartir** en YouTube, TikTok y las demás, y elegir Andriu Dex Downloader.
+
+Requiere Android 10 o posterior.
+
+## Instalar en Windows
 
 1. Descarga el archivo `AndriuDexDownloader-…-setup.exe` de la [última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest).
 2. Ábrelo y sigue los pasos. No necesita permisos de administrador ni instalar nada más.
@@ -41,4 +50,4 @@ Solo funciona con publicaciones públicas. Muchas de Facebook e Instagram piden 
 
 El programa es gratuito. Su código no es público y todos los derechos están reservados.
 
-Incluye componentes de terceros con sus propias licencias, entre ellos [FFmpeg](https://ffmpeg.org) (GPL versión 3, [código fuente](https://github.com/FFmpeg/FFmpeg)), [yt-dlp](https://github.com/yt-dlp/yt-dlp) y [Deno](https://github.com/denoland/deno). Los textos completos están en la carpeta `licenses` de la instalación.
+Incluye componentes de terceros con sus propias licencias, entre ellos [FFmpeg](https://ffmpeg.org) (GPL versión 3, [código fuente](https://github.com/FFmpeg/FFmpeg) y [compilación para Android](ffmpeg-android)), [yt-dlp](https://github.com/yt-dlp/yt-dlp) y [Deno](https://github.com/denoland/deno). Los textos completos están en la carpeta `licenses` de la instalación y, en Android, al final de la pantalla principal.
