@@ -1,6 +1,6 @@
 # Andriu Dex Downloader
 
-Programa de Windows para guardar audio y video de YouTube.
+Programa de Windows para guardar audio y video público de YouTube, Facebook, X, TikTok e Instagram (experimental).
 
 **[Descargar la última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest)**
 
@@ -10,7 +10,7 @@ Programa de Windows para guardar audio y video de YouTube.
 
 - **Audio:** MP3, FLAC, WAV u original, con portada en MP3 y FLAC.
 - **Video:** MP4 o WebM, con selección de resolución.
-- **Playlists y Mix:** eliges las canciones y las recibes en un ZIP.
+- **Playlists y Mix de YouTube:** eliges las canciones y las recibes en un ZIP.
 - **Recorte** de un fragmento y varias descargas a la vez.
 - **Actualizaciones** desde el propio programa.
 
@@ -25,13 +25,17 @@ Requiere Windows 10 u 11 de 64 bits.
 
 ## Privacidad
 
-El programa no recopila datos ni usa cuentas. Se conecta a YouTube para buscar y descargar, y a GitHub y PyPI para buscar actualizaciones. El historial se guarda solo en tu equipo.
+El programa no recopila datos ni usa cuentas. Se conecta al sitio de cada enlace para buscar y descargar, y a GitHub y PyPI para buscar actualizaciones. El historial se guarda solo en tu equipo.
 
 ## Uso responsable
 
-Descarga solo contenido propio, de dominio público, con una licencia que lo permita o con autorización de su titular. Las condiciones de YouTube restringen las descargas, y cada persona es responsable de cumplirlas y de respetar los derechos de autor.
+Descarga solo contenido propio, de dominio público, con una licencia que lo permita o con autorización de su titular. Las condiciones de estos sitios restringen las descargas, y cada persona es responsable de cumplirlas y de respetar los derechos de autor.
 
-Este proyecto es independiente y no está afiliado a YouTube ni a Google.
+Este proyecto es independiente y no está afiliado a YouTube, Google, Meta, X, TikTok ni a ningún otro sitio.
+
+## Limitaciones
+
+Solo funciona con publicaciones públicas. Muchas de Facebook e Instagram piden iniciar sesión, y esas no se pueden descargar.
 
 ## Licencias
 
