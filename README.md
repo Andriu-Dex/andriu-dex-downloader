@@ -1,6 +1,6 @@
 # Andriu Dex Downloader
 
-Programa para Windows y Android que guarda audio y video público de YouTube, Facebook, X, TikTok e Instagram (experimental).
+Programa para Windows, Linux y Android que guarda audio y video público de YouTube, Facebook, X, TikTok e Instagram (experimental).
 
 **[Descargar la última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest)**
 
@@ -32,6 +32,14 @@ El instalador no está firmado, así que Windows puede mostrar «Windows protegi
 
 Requiere Windows 10 u 11 de 64 bits.
 
+## Usar en Linux (Ubuntu)
+
+1. Descarga `AndriuDexDownloader-linux.AppImage` de la [última versión](https://github.com/Andriu-Dex/andriu-dex-downloader/releases/latest) y guárdalo en una carpeta tuya, por ejemplo `Aplicaciones`.
+2. Haz clic derecho sobre el archivo, abre **Propiedades** y activa **Ejecutar como programa**.
+3. Ábrelo con doble clic. No instala nada y se añade solo al menú de aplicaciones.
+
+Requiere Ubuntu 22.04 o posterior de 64 bits (x86).
+
 ## Privacidad
 
 El programa no recopila datos ni usa cuentas. Se conecta al sitio de cada enlace para buscar y descargar, y a GitHub y PyPI para buscar actualizaciones. El historial se guarda solo en tu equipo.
@@ -50,4 +58,4 @@ Solo funciona con publicaciones públicas. Muchas de Facebook e Instagram piden 
 
 El programa es gratuito. Su código no es público y todos los derechos están reservados.
 
-Incluye componentes de terceros con sus propias licencias, entre ellos [FFmpeg](https://ffmpeg.org) (GPL versión 3, [código fuente](https://github.com/FFmpeg/FFmpeg) y [compilación para Android](ffmpeg-android)), [yt-dlp](https://github.com/yt-dlp/yt-dlp) y [Deno](https://github.com/denoland/deno). Los textos completos están en la carpeta `licenses` de la instalación y, en Android, al final de la pantalla principal.
+Incluye componentes de terceros con sus propias licencias, entre ellos [FFmpeg](https://ffmpeg.org) (GPL versión 3, [código fuente](https://github.com/FFmpeg/FFmpeg) y [compilación para Android](ffmpeg-android)), [Qt](https://www.qt.io) (LGPL versión 3), [yt-dlp](https://github.com/yt-dlp/yt-dlp) y [Deno](https://github.com/denoland/deno). Los textos completos están en la carpeta `licenses` de la instalación y, en Android y Linux, al final de la pantalla principal.
